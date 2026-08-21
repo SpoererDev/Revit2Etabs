@@ -2,8 +2,8 @@
 
 ## API en Vercel
 
-La API FastAPI se publica desde `src.api.src.server:app`, configurado en
-`pyproject.toml`. El runtime web instala solamente las dependencias del pipeline
+La API FastAPI se publica desde `main:app`, configurado en `pyproject.toml`; el
+entrypoint delega la aplicación a `src.api.src.server:app`. El runtime web instala solamente las dependencias del pipeline
 geométrico; `.vercelignore` excluye la interfaz de escritorio, visualizadores,
 datos y pruebas del bundle serverless.
 
