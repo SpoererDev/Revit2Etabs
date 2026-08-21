@@ -4,8 +4,8 @@
 
 La API FastAPI se publica desde `src.api.src.server:app`, configurado en
 `pyproject.toml`. El runtime web instala solamente las dependencias del pipeline
-geométrico y excluye la interfaz de escritorio, visualizadores, datos y pruebas
-del bundle serverless.
+geométrico; `.vercelignore` excluye la interfaz de escritorio, visualizadores,
+datos y pruebas del bundle serverless.
 
 Variables opcionales:
 

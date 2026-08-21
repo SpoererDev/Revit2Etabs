@@ -1,9 +1,0 @@
-{
-  "$schema": "https://openapi.vercel.sh/vercel.json",
-  "functions": {
-    "src/api/src/server.py": {
-      "maxDuration": 300,
-      "excludeFiles": "{venv/**,build/**,dist/**,data/**,logs/**,tests/**,specs/**,**/__pycache__/**,app.py,run_app.py,Revit2Etabs.spec}"
-    }
-  }
-}

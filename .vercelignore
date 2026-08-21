@@ -1,0 +1,12 @@
+venv/
+build/
+dist/
+data/
+logs/
+tests/
+specs/
+**/__pycache__/
+app.py
+run_app.py
+Revit2Etabs.spec
+*.ipynb
