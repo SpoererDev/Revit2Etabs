@@ -1,6 +1,5 @@
 import numpy as np
 import logging
-from utils.visualizer import StructuralVisualizer
 
 logger = logging.getLogger("Revit2Etabs.Service.GeometryOptimizer")
 
@@ -9,7 +8,6 @@ class GeometryOptimizer:
 
     def __init__(self, model):
         self.model = model
-        self.visualizer = StructuralVisualizer(model)
 
     def remove_short_elements(self, min_length=0.20):
         """

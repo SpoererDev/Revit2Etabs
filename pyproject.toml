@@ -1,0 +1,14 @@
+[project]
+name = "revit2etabs-api"
+version = "0.1.0"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+  "fastapi>=0.117,<1",
+  "numpy==2.2.6",
+  "pydantic>=2.10,<3",
+  "scikit-learn==1.8.0",
+  "shapely==2.1.2",
+]
+
+[tool.vercel]
+entrypoint = "main:app"

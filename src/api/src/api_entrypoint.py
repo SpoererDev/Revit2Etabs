@@ -10,7 +10,6 @@ from domain.model import Model
 from services.revit_loader import RevitLoader
 from services.geometry_optimizer import GeometryOptimizer
 from services.grid_factory import GridFactory
-from utils.visualizer_Pyvista import StructuralVisualizerPyVista
 
 def procesar_geometria_backend_Etabs(revit_json_data: dict, params: dict) -> dict:
     # 1. Inicializar el Modelo
@@ -22,8 +21,6 @@ def procesar_geometria_backend_Etabs(revit_json_data: dict, params: dict) -> dic
     
     grid_factory = GridFactory(modelo)
     optimizer = GeometryOptimizer(modelo)
-    pyviz= StructuralVisualizerPyVista(modelo)
-    
     # Parámetros de Procesamiento Selectivo
     remove_short_elements = params.get('removeShort', False)
     adjust_to_grids = params.get('adjustToGrids', False)
