@@ -1,5 +1,21 @@
 # Revit2Etabs
 
+## API en Vercel
+
+La API FastAPI se publica desde `src.api.src.server:app`, configurado en
+`pyproject.toml`. El runtime web instala solamente las dependencias del pipeline
+geométrico y excluye la interfaz de escritorio, visualizadores, datos y pruebas
+del bundle serverless.
+
+Variables opcionales:
+
+- `MTWEB_ALLOWED_ORIGINS`: orígenes adicionales separados por comas.
+- `MTWEB_ORIGIN_REGEX`: patrón de orígenes permitido. Por defecto acepta los
+  despliegues de Vercel del proyecto `mtweb`.
+
+Endpoints de verificación: `GET /` y `GET /health`. El procesamiento se expone
+como `POST /procesar`.
+
 Revit2Etabs is an automated structural engineering pipeline that bridges the gap between Autodesk Revit (BIM) and CSI ETABS (structural analysis). It takes JSON-exported structural data from Revit, processes and optimizes the geometry, and automatically generates an analytical model in ETABS via its COM API.
 
 ## 🚀 Features
